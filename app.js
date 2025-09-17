@@ -1,4 +1,4 @@
-const API_KEY = "571958142b584996b4c105324251609"
+const API_KEY = ""
 const searchQuery = document.querySelector("#searchQuery");
 const searchlocation = document.querySelector(".location");
 //const searchIcon = document.querySelector(".search-icon");
